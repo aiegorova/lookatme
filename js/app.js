@@ -369,7 +369,7 @@ function itemDialog(it) {
   const nOut = it ? (store.outfitsByItem.get(it.id) || new Set()).size : 0;
   const m = modal(isNew ? "Новая вещь" : store.itemLabel(it), el("div", { class: "item-dialog" },
     el("div", null, imgBox, file,
-      el("label", { class: "check" }, removeBg, " убирать белый фон у нового фото"),
+      el("label", { class: "check" }, removeBg, " убирать однотонный фон у нового фото"),
       el("button", { class: "btn sm", onclick: () => file.click() }, it ? "Заменить фото" : "Выбрать фото")),
     el("div", { class: "form" },
       el("div", { class: "field" }, el("label", null, "Название"), name),
