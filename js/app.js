@@ -166,7 +166,7 @@ function welcome() {
     }
   };
   const btns = el("div", { class: "col" },
-    el("button", { class: "btn primary wide", onclick: run }, "Загрузить Алену Ермилову из презентации (52 вещи, 61 образ)"),
+    el("button", { class: "btn primary wide", onclick: run }, "Загрузить Алену Ермилову (52 вещи, 61 образ)"),
     el("button", { class: "btn wide", onclick: async () => {
       const name = await promptDialog("Имя клиента", "", "Создать");
       if (!name) return;
